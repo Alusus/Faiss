@@ -579,6 +579,15 @@ Return codes from C API functions.
 
 ### Functions
 
+#### getBuildDependencies
+
+```
+func getBuildDependencies(): Array[String];
+```
+
+A function that return an array of libraries and packages required to build a binary version of the
+application.
+
 #### getLastError
 
 ```
@@ -595,13 +604,15 @@ Standalone k-means.
 
 ## GPU Support
 
-To enable GPU acceleration, set the environment variable before running:
+To enable Vulkan backend, pass the `ggml_use_vulkan` option to Alusus compiler when running/compiling
+your app:
 
-```bash
-export FAISS_USE_GPU=1
+```
+alusus --opt faiss_use_gpu my_app.alusus
 ```
 
-The library will automatically load GPU-enabled binaries when available. See [FAISS GPU documentation](https://github.com/facebookresearch/faiss/wiki/Faiss-on-the-GPU) for details.
+This option will make the library load the GPU-enabled binaries instead of the CPU binaries.
+See [FAISS GPU documentation](https://github.com/facebookresearch/faiss/wiki/Faiss-on-the-GPU) for details.
 
 ## Index Factory Strings
 

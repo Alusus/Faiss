@@ -24,6 +24,7 @@
 
     // الدوال الأساسية
 
+    عرف هات_اعتماديات_البناء: لقب getBuildDependencies؛
     عرف هات_آخر_خطأ: لقب getLastError؛
     عرف تجميع_كيمينز: لقب kmeansClustering؛
 

@@ -1127,6 +1127,22 @@ handler this.symmetricDis(i: Int[64], j: Int[64], vd: ref[array[Float]]): Int
 
 ### الدوال
 
+#### هات_اعتماديات_البناء (getBuildDependencies)
+
+```
+دالة هات_اعتماديات_البناء(): مـصفوفة[نـص]؛
+```
+
+<div dir=ltr>
+
+```
+func getBuildDependencies(): Array[String];
+```
+
+</div>
+
+دالة تعيد مصفوفة من المكتبات و الحزم الضرورية لبناء نسخة تنفيذية من التطبيق.
+
 #### هات_آخر_خطأ / getLastError
 
 ```
@@ -1159,19 +1175,24 @@ func kmeansClustering(d: ArchWord, n: ArchWord, k: ArchWord, x: ref[array[Float]
 
 k-means مستقل.
 
-## دعم GPU
+## دعم معالج الرسوميات
 
-لتفعيل تسريع GPU، قم بتعيين متغير البيئة قبل التشغيل:
+لتفعيل معالج الرسوميات والحصول على أداء أفضل، مرر الخيار `فيس_استعمل_معالج_الرسوميات` (`faiss_use_gpu`) لمترجم الأسس أثناء تشغيل أو ترجمة برنامجك:
+
+```
+الأسس --خيار فيس_استعمل_معالج_الرسوميات برنامجي.أسس
+```
 
 <div dir=ltr>
 
 ```
-export FAISS_USE_GPU=1
+alusus --opt faiss_use_gpu my_app.alusus
 ```
 
 </div>
 
-ستقوم المكتبة تلقائياً بتحميل الملفات الثنائية المفعّلة لـ GPU عند توفرها. راجع [توثيق FAISS GPU](https://github.com/facebookresearch/faiss/wiki/Faiss-on-the-GPU) للتفاصيل.
+هذا الخيار سيجعل المكتبة تحمل الملفات الثنائية المفعّلة لـمعالج الرسوميات بدل مكتبات المعالج المركزي.
+راجع [توثيق FAISS GPU](https://github.com/facebookresearch/faiss/wiki/Faiss-on-the-GPU) للتفاصيل.
 
 ## نصوص مصنع الفهرس
 

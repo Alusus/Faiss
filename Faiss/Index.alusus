@@ -275,7 +275,7 @@
         handler this.maxCodes: ArchWord;
 
         @expname[faiss_IndexBinaryIVF_set_max_codes]
-        handler this.maxCodes = ArchWord
+        handler this.maxCodes = ArchWord;
 
         @expname[faiss_IndexBinaryIVF_use_heap]
         handler this.useHeap: Int;

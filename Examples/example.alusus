@@ -1,12 +1,12 @@
 import "Srl/Console";
 import "Srl/Array";
 import "Apm";
-Apm.importPackage("Alusus/Faiss@0.1");
+Apm.importPackage("Alusus/Faiss@1.0");
 use Srl;
 use Faiss;
 
 // Input data
-def D: Int = 4;
+var D: Int = 4;
 def xb: Array[Float]({
     1.0,  2.0,  3.0,  4.0,
     2.0,  3.0,  4.0,  5.0,

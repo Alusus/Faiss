@@ -14,7 +14,7 @@
 
 ```
 اشمل "مـحا"؛
-مـحا.اشمل_حزمة("Alusus/Faiss@0.1"، "فـيس.أسس")؛
+مـحا.اشمل_حزمة("Alusus/Faiss@1.0"، "فـيس.أسس")؛
 استخدم فـيس؛
 ```
 
@@ -23,7 +23,7 @@
 
 ```
 import "Apm";
-Apm.importPackage("Alusus/Faiss@0.1");
+Apm.importPackage("Alusus/Faiss@1.0");
 use Faiss;
 ```
 
@@ -37,7 +37,7 @@ use Faiss;
 اشمل "مـتم/طـرفية"؛
 اشمل "مـتم/مـصفوفة"؛
 اشمل "مـحا"؛
-مـحا.اشمل_حزمة("Alusus/Faiss@0.1"، "فـيس.أسس")؛
+مـحا.اشمل_حزمة("Alusus/Faiss@1.0"، "فـيس.أسس")؛
 استخدم مـتم؛
 استخدم فـيس؛
 
@@ -67,7 +67,7 @@ use Faiss;
 import "Srl/Console";
 import "Srl/Array";
 import "Apm";
-Apm.importPackage("Alusus/Faiss@0.1");
+Apm.importPackage("Alusus/Faiss@1.0");
 use Srl;
 use Faiss;
 

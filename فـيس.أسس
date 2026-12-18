@@ -1,393 +1,395 @@
 اشمل "Faiss"؛
 
-عرف فـيس: لقب Faiss؛
+ترجمة ar فـيس: Faiss؛
 @دمج وحدة فـيس {
     // الثوابت
 
-    عرف رمـز_خطأ: {
-        عرف _نجاح_: لقب ErrorCode.OK؛
-        عرف _استثناء_مجهول_: لقب ErrorCode.UNKNOWN_EXCEPT؛
-        عرف _استثناء_فيس_: لقب ErrorCode.FAISS_EXCEPT؛
-        عرف _استثناء_قياسي_: لقب ErrorCode.STD_EXCEPT؛
+    ترجمة ar رمـز_خطأ: ErrorCode؛
+    @دمج عرف ErrorCode: {
+        ترجمة ar _نجاح_: OK؛
+        ترجمة ar _استثناء_مجهول_: UNKNOWN_EXCEPT؛
+        ترجمة ar _استثناء_فيس_: FAISS_EXCEPT؛
+        ترجمة ar _استثناء_قياسي_: STD_EXCEPT؛
     }
 
-    عرف نـوع_قياس: {
-        عرف _نتاج_داخلي_: لقب MetricType.INNER_PRODUCT؛
-        عرف _ل2_: لقب MetricType.L2؛
-        عرف _ل1_: لقب MetricType.L1؛
-        عرف _ل8_: لقب MetricType.LINF؛
-        عرف _لس_: لقب MetricType.LP؛
-        عرف _كانبيرا_: لقب MetricType.CANBERRA؛
-        عرف _براي_كرتس_: لقب MetricType.BRAY_CURTIS؛
-        عرف _جنسن_شانون_: لقب MetricType.JENSEN_SHANNON؛
+    ترجمة ar نـوع_قياس: MetricType؛
+    @دمج عرف MetricType: {
+        ترجمة ar _نتاج_داخلي_: INNER_PRODUCT؛
+        ترجمة ar _ل2_: L2؛
+        ترجمة ar _ل1_: L1؛
+        ترجمة ar _ل8_: LINF؛
+        ترجمة ar _لس_: LP؛
+        ترجمة ar _كانبيرا_: CANBERRA؛
+        ترجمة ar _براي_كرتس_: BRAY_CURTIS؛
+        ترجمة ar _جنسن_شانون_: JENSEN_SHANNON؛
     }
 
     // الدوال الأساسية
 
-    عرف هات_اعتماديات_البناء: لقب getBuildDependencies؛
-    عرف هات_آخر_خطأ: لقب getLastError؛
-    عرف تجميع_كيمينز: لقب kmeansClustering؛
+    ترجمة ar هات_اعتماديات_البناء: getBuildDependencies؛
+    ترجمة ar هات_آخر_خطأ: getLastError؛
+    ترجمة ar تجميع_كيمينز: kmeansClustering؛
 
     // قائمة الصوانات
 
-    عرف قـائمة_صوانات: لقب BufferList؛
+    ترجمة ar قـائمة_صوانات: BufferList؛
     @دمج صنف قـائمة_صوانات {
-        عرف أنشئ: لقب new؛
-        عرف حرر: لقب free؛
-        عرف ألحق_صوانا: لقب appendBuffer؛
-        عرف أضف: لقب add؛
-        عرف انسخ_مدى: لقب copyRange؛
-        عرف حجم_الصوان: لقب bufferSize؛
-        عرف مؤشر_الكتابة: لقب wp؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حرر: free؛
+        ترجمة ar ألحق_صوانا: appendBuffer؛
+        ترجمة ar أضف: add؛
+        ترجمة ar انسخ_مدى: copyRange؛
+        ترجمة ar حجم_الصوان: bufferSize؛
+        ترجمة ar مؤشر_الكتابة: wp؛
     }
 
     // مدى وسيط
 
-    عرف مـدى_وسيط: لقب ParameterRange؛
+    ترجمة ar مـدى_وسيط: ParameterRange؛
     @دمج صنف مـدى_وسيط {
-        عرف الاسم: لقب name؛
-        عرف هات_القيم: لقب getValues؛
+        ترجمة ar الاسم: name؛
+        ترجمة ar هات_القيم: getValues؛
     }
 
     // فضاء المعامل
 
-    عرف فـضاء_وسيط: لقب ParameterSpace؛
+    ترجمة ar فـضاء_وسيط: ParameterSpace؛
     @دمج صنف فـضاء_وسيط {
-        عرف أنشئ: لقب new؛
-        عرف حرر: لقب free؛
-        عرف عدد_التوليفات: لقب nCombinations؛
-        عرف هات_اسم_توليفة: لقب getCombinationName؛
-        عرف حدد_وسيط_فهرس: لقب setIndexParameter؛
-        عرف حدد_وسطاء_فهرس: لقب setIndexParameters؛
-        عرف حدد_وسطاء_الفهرس_رقميا: لقب seIndexParametersCno؛
-        عرف اعرض: لقب display؛
-        عرف أضف_مدى: لقب addRange؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حرر: free؛
+        ترجمة ar عدد_التوليفات: nCombinations؛
+        ترجمة ar هات_اسم_توليفة: getCombinationName؛
+        ترجمة ar حدد_وسيط_فهرس: setIndexParameter؛
+        ترجمة ar حدد_وسطاء_فهرس: setIndexParameters؛
+        ترجمة ar حدد_وسطاء_الفهرس_رقميا: seIndexParametersCno؛
+        ترجمة ar اعرض: display؛
+        ترجمة ar أضف_مدى: addRange؛
     }
 
     // نتيجة استعلام المدى
 
-    عرف نـتيجة_استعلام_مدى: لقب RangeQueryResult؛
+    ترجمة ar نـتيجة_استعلام_مدى: RangeQueryResult؛
     @دمج صنف نـتيجة_استعلام_مدى {
-        عرف أضف: لقب add؛
-        عرف رقم_الاستعلام: لقب qno؛
-        عرف عدد_النتائج: لقب nres؛
-        عرف النتيجة_الجزئية: لقب pres؛
+        ترجمة ar أضف: add؛
+        ترجمة ar رقم_الاستعلام: qno؛
+        ترجمة ar عدد_النتائج: nres؛
+        ترجمة ar النتيجة_الجزئية: pres؛
     }
 
     // نتيجة بحث المدى
 
-    عرف نـتيجة_بحث_مدى: لقب RangeSearchResult؛
+    ترجمة ar نـتيجة_بحث_مدى: RangeSearchResult؛
     @دمج صنف نـتيجة_بحث_مدى {
-        عرف أنشئ: لقب new؛
-        عرف حرر: لقب free؛
-        عرف نفذ_التخصيص: لقب doAllocation؛
-        عرف عدد_الاستعلامات: لقب nq؛
-        عرف حجم_الصوان: لقب bufferSize؛
-        عرف هات_الحدود: لقب getLims؛
-        عرف هات_الوسوم: لقب getLabels؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حرر: free؛
+        ترجمة ar نفذ_التخصيص: doAllocation؛
+        ترجمة ar عدد_الاستعلامات: nq؛
+        ترجمة ar حجم_الصوان: bufferSize؛
+        ترجمة ar هات_الحدود: getLims؛
+        ترجمة ar هات_الوسوم: getLabels؛
     }
 
-    عرف نـتيجة_بحث_مدى_جزئية: لقب RangeSearchPartialResult؛
+    ترجمة ar نـتيجة_بحث_مدى_جزئية: RangeSearchPartialResult؛
     @دمج صنف نـتيجة_بحث_مدى_جزئية {
-        عرف أنشئ: لقب new؛
-        عرف حدد_الحدود: لقب setLims؛
-        عرف أنه: لقب finalize؛
-        عرف نتيجة_جديدة: لقب newResult؛
-        عرف النتيجة: لقب res؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حدد_الحدود: setLims؛
+        ترجمة ar أنه: finalize؛
+        ترجمة ar نتيجة_جديدة: newResult؛
+        ترجمة ar النتيجة: res؛
     }
 
     // منتقي المعرف
 
-    عرف مـنتقي_معرف: لقب IdSelector؛
+    ترجمة ar مـنتقي_معرف: IdSelector؛
     @دمج صنف مـنتقي_معرف {
-        عرف حرر: لقب free؛
-        عرف أهو_عضو: لقب isMember؛
+        ترجمة ar حرر: free؛
+        ترجمة ar أهو_عضو: isMember؛
     }
 
-    عرف مـنتقي_معرف_حزمة: لقب IdSelectorBatch؛
+    ترجمة ar مـنتقي_معرف_حزمة: IdSelectorBatch؛
     @دمج صنف مـنتقي_معرف_حزمة {
-        عرف منتقي_المعرف: لقب idSelector؛
-        عرف أنشئ: لقب new؛
-        عرف حرر: لقب free؛
-        عرف عدد_البتات: لقب nbits؛
-        عرف القناع: لقب mask؛
+        ترجمة ar منتقي_المعرف: idSelector؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حرر: free؛
+        ترجمة ar عدد_البتات: nbits؛
+        ترجمة ar القناع: mask؛
     }
 
-    عرف مـنتقي_معرف_بتماب: لقب IdSelectorBitmap؛
+    ترجمة ar مـنتقي_معرف_بتماب: IdSelectorBitmap؛
     @دمج صنف مـنتقي_معرف_بتماب {
-        عرف منتقي_المعرف: لقب idSelector؛
-        عرف أنشئ: لقب new؛
-        عرف حرر: لقب free؛
-        عرف العدد: لقب n؛
-        عرف الخريطة: لقب bitmap؛
+        ترجمة ar منتقي_المعرف: idSelector؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حرر: free؛
+        ترجمة ar العدد: n؛
+        ترجمة ar الخريطة: bitmap؛
     }
 
-    عرف مـنتقي_معرف_مدى: لقب IdSelectorRange؛
+    ترجمة ar مـنتقي_معرف_مدى: IdSelectorRange؛
     @دمج صنف مـنتقي_معرف_مدى {
-        عرف منتقي_المعرف: لقب idSelector؛
-        عرف أنشئ: لقب new؛
-        عرف حرر: لقب free؛
-        عرف الحد_الأدنى: لقب imin؛
-        عرف الحد_الأقصى: لقب imax؛
+        ترجمة ar منتقي_المعرف: idSelector؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حرر: free؛
+        ترجمة ar الحد_الأدنى: imin؛
+        ترجمة ar الحد_الأقصى: imax؛
     }
 
-    عرف مـنتقي_معرف_نفي: لقب IdSelectorNot؛
+    ترجمة ar مـنتقي_معرف_نفي: IdSelectorNot؛
     @دمج صنف مـنتقي_معرف_نفي {
-        عرف منتقي_المعرف: لقب idSelector؛
-        عرف أنشئ: لقب new؛
+        ترجمة ar منتقي_المعرف: idSelector؛
+        ترجمة ar أنشئ: new؛
     }
 
-    عرف مـنتقي_معرف_و: لقب IdSelectorAnd؛
+    ترجمة ar مـنتقي_معرف_و: IdSelectorAnd؛
     @دمج صنف مـنتقي_معرف_و {
-        عرف منتقي_المعرف: لقب idSelector؛
-        عرف أنشئ: لقب new؛
+        ترجمة ar منتقي_المعرف: idSelector؛
+        ترجمة ar أنشئ: new؛
     }
 
-    عرف مـنتقي_معرف_أو: لقب IdSelectorOr؛
+    ترجمة ar مـنتقي_معرف_أو: IdSelectorOr؛
     @دمج صنف مـنتقي_معرف_أو {
-        عرف منتقي_المعرف: لقب idSelector؛
-        عرف أنشئ: لقب new؛
+        ترجمة ar منتقي_المعرف: idSelector؛
+        ترجمة ar أنشئ: new؛
     }
 
-    عرف مـنتقي_معرف_أو_حصري: لقب IdSelectorXor؛
+    ترجمة ar مـنتقي_معرف_أو_حصري: IdSelectorXor؛
     @دمج صنف مـنتقي_معرف_أو_حصري {
-        عرف منتقي_المعرف: لقب idSelector؛
-        عرف أنشئ: لقب new؛
+        ترجمة ar منتقي_المعرف: idSelector؛
+        ترجمة ar أنشئ: new؛
     }
 
     // حاسب المسافة
 
-    عرف حـاسب_مسافة: لقب DistanceComputer؛
+    ترجمة ar حـاسب_مسافة: DistanceComputer؛
     @دمج صنف حـاسب_مسافة {
-        عرف حدد_الاستعلام: لقب setQuery؛
-        عرف مسافة_متجه_للاستعلام: لقب vectorToQueryDis؛
-        عرف مسافة_متماثلة: لقب symmetricDis؛
-        عرف حرر: لقب free؛
+        ترجمة ar حدد_الاستعلام: setQuery؛
+        ترجمة ar مسافة_متجه_للاستعلام: vectorToQueryDis؛
+        ترجمة ar مسافة_متماثلة: symmetricDis؛
+        ترجمة ar حرر: free؛
     }
 
     // التجميع
 
-    عرف وسـطاء_تجميع: لقب ClusteringParameters؛
+    ترجمة ar وسـطاء_تجميع: ClusteringParameters؛
     @دمج صنف وسـطاء_تجميع {
-        عرف هيئ: لقب init؛
+        ترجمة ar هيئ: init؛
     }
 
-    عرف إحـصائيات_دورة_تجميع: لقب ClusteringIterationStats؛
+    ترجمة ar إحـصائيات_دورة_تجميع: ClusteringIterationStats؛
     @دمج صنف إحـصائيات_دورة_تجميع {
-        عرف الهدف: لقب obj؛
-        عرف الوقت: لقب time؛
-        عرف وقت_البحث: لقب timeSearch؛
-        عرف عامل_عدم_التوازن: لقب imbalanceFactor؛
-        عرف عدد_الانقسامات: لقب nSplit؛
+        ترجمة ar الهدف: obj؛
+        ترجمة ar الوقت: time؛
+        ترجمة ar وقت_البحث: timeSearch؛
+        ترجمة ar عامل_عدم_التوازن: imbalanceFactor؛
+        ترجمة ar عدد_الانقسامات: nSplit؛
     }
 
-    عرف تـجميع: لقب Clustering؛
+    ترجمة ar تـجميع: Clustering؛
     @دمج صنف تـجميع {
-        عرف أنشئ: لقب new؛
-        عرف حرر: لقب free؛
-        عرف عدد_الدورات: لقب nIter؛
-        عرف عدد_الإعادات: لقب nRedo؛
-        عرف إطناب: لقب verbose؛
-        عرف كروي: لقب spherical؛
-        عرف مراكز_صحيحة: لقب intCentroids؛
-        عرف حدث_الفهرس: لقب updateIndex؛
-        عرف مراكز_مجمدة: لقب frozenCentroids؛
-        عرف أقل_نقاط_لكل_مركز: لقب minPointsPerCentroid؛
-        عرف أكثر_نقاط_لكل_مركز: لقب maxPointsPerCentroid؛
-        عرف البذرة: لقب seed؛
-        عرف حجم_كتلة_فك_الترميز: لقب decodeBlockSize؛
-        عرف البعد: لقب d؛
-        عرف عدد_المراكز: لقب k؛
-        عرف هات_المراكز: لقب getCentroids؛
-        عرف هات_إحصائيات_الدورة: لقب getIterationStats؛
-        عرف درب: لقب train؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حرر: free؛
+        ترجمة ar عدد_الدورات: nIter؛
+        ترجمة ar عدد_الإعادات: nRedo؛
+        ترجمة ar إطناب: verbose؛
+        ترجمة ar كروي: spherical؛
+        ترجمة ar مراكز_صحيحة: intCentroids؛
+        ترجمة ar حدث_الفهرس: updateIndex؛
+        ترجمة ar مراكز_مجمدة: frozenCentroids؛
+        ترجمة ar أقل_نقاط_لكل_مركز: minPointsPerCentroid؛
+        ترجمة ar أكثر_نقاط_لكل_مركز: maxPointsPerCentroid؛
+        ترجمة ar البذرة: seed؛
+        ترجمة ar حجم_كتلة_فك_الترميز: decodeBlockSize؛
+        ترجمة ar البعد: d؛
+        ترجمة ar عدد_المراكز: k؛
+        ترجمة ar هات_المراكز: getCentroids؛
+        ترجمة ar هات_إحصائيات_الدورة: getIterationStats؛
+        ترجمة ar درب: train؛
     }
 
     // الفهارس
 
-    عرف فـهرس: لقب Index؛
+    ترجمة ar فـهرس: Index؛
     @دمج صنف فـهرس {
-        عرف أنشئ: لقب new؛
-        عرف حمل: لقب load؛
-        عرف احفظ: لقب save؛
-        عرف استنسخ: لقب clone؛
-        عرف حرر: لقب free؛
-        عرف البعد: لقب d؛
-        عرف العدد_الكلي: لقب nTotal؛
-        عرف مدرب: لقب isTrained؛
-        عرف نوع_القياس: لقب metricType؛
-        عرف إطناب: لقب verbose؛
-        عرف درب: لقب train؛
-        عرف أضف: لقب add؛
-        عرف ابحث: لقب search؛
-        عرف بحث_المدى: لقب rangeSearch؛
-        عرف عين: لقب assign؛
-        عرف أعد_الضبط: لقب reset؛
-        عرف احذف_المعرفات: لقب removeIds؛
-        عرف أعد_البناء: لقب reconstruct؛
-        عرف احسب_المتبقي: لقب computeResidual؛
-        عرف هات_حجم_الشفرة: لقب getSaCodeSize؛
-        عرف رمز: لقب saEncode؛
-        عرف فك_الترميز: لقب saDecode؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حمل: load؛
+        ترجمة ar احفظ: save؛
+        ترجمة ar استنسخ: clone؛
+        ترجمة ar حرر: free؛
+        ترجمة ar البعد: d؛
+        ترجمة ar العدد_الكلي: nTotal؛
+        ترجمة ar مدرب: isTrained؛
+        ترجمة ar نوع_القياس: metricType؛
+        ترجمة ar إطناب: verbose؛
+        ترجمة ar درب: train؛
+        ترجمة ar أضف: add؛
+        ترجمة ar ابحث: search؛
+        ترجمة ar بحث_المدى: rangeSearch؛
+        ترجمة ar عين: assign؛
+        ترجمة ar أعد_الضبط: reset؛
+        ترجمة ar احذف_المعرفات: removeIds؛
+        ترجمة ar أعد_البناء: reconstruct؛
+        ترجمة ar احسب_المتبقي: computeResidual؛
+        ترجمة ar هات_حجم_الشفرة: getSaCodeSize؛
+        ترجمة ar رمز: saEncode؛
+        ترجمة ar فك_الترميز: saDecode؛
     }
 
-    عرف فـهرس_ثنائي: لقب IndexBinary؛
+    ترجمة ar فـهرس_ثنائي: IndexBinary؛
     @دمج صنف فـهرس_ثنائي {
-        عرف الفهرس: لقب index؛
-        عرف أنشئ: لقب new؛
-        عرف استنسخ: لقب clone؛
-        عرف حرر: لقب free؛
-        عرف البعد: لقب d؛
-        عرف مدرب: لقب isTrained؛
-        عرف العدد_الكلي: لقب nTotal؛
-        عرف نوع_القياس: لقب metricType؛
-        عرف إطناب: لقب verbose؛
-        عرف درب: لقب train؛
-        عرف أضف: لقب add؛
-        عرف ابحث: لقب search؛
-        عرف عين: لقب assign؛
-        عرف أعد_الضبط: لقب reset؛
-        عرف احذف_المعرفات: لقب removeIds؛
-        عرف أعد_البناء: لقب reconstruct؛
+        ترجمة ar الفهرس: index؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar استنسخ: clone؛
+        ترجمة ar حرر: free؛
+        ترجمة ar البعد: d؛
+        ترجمة ar مدرب: isTrained؛
+        ترجمة ar العدد_الكلي: nTotal؛
+        ترجمة ar نوع_القياس: metricType؛
+        ترجمة ar إطناب: verbose؛
+        ترجمة ar درب: train؛
+        ترجمة ar أضف: add؛
+        ترجمة ar ابحث: search؛
+        ترجمة ar عين: assign؛
+        ترجمة ar أعد_الضبط: reset؛
+        ترجمة ar احذف_المعرفات: removeIds؛
+        ترجمة ar أعد_البناء: reconstruct؛
     }
 
-    عرف فـهرس_ثنائي_ملف_معكوس: لقب IndexBinaryIvf؛
+    ترجمة ar فـهرس_ثنائي_ملف_معكوس: IndexBinaryIvf؛
     @دمج صنف فـهرس_ثنائي_ملف_معكوس {
-        عرف الفهرس_الثنائي: لقب indexBinary؛
-        عرف حرر: لقب free؛
-        عرف مثل: لقب cast؛
-        عرف عدد_القوائم: لقب nList؛
-        عرف عدد_الاستقصاءات: لقب nProbe؛
-        عرف المكمم: لقب quantizer؛
-        عرف يمتلك_الحقول: لقب ownFields؛
-        عرف أقصى_شفرات: لقب maxCodes؛
-        عرف استخدم_الكومة: لقب useHeap؛
-        عرف بحث_لكل_قائمة_معكوسة: لقب perInvlistSearch؛
-        عرف ادمج_من: لقب mergeFrom؛
-        عرف ابحث_في_المحدد_مسبقا: لقب searchPreassigned؛
-        عرف هات_حجم_القائمة: لقب getListSize؛
-        عرف اصنع_تعيينا_مباشرا: لقب makeDirectMap؛
-        عرف عامل_عدم_التوازن: لقب imbalanceFactor؛
-        عرف اطبع_الإحصائيات: لقب printStats؛
+        ترجمة ar الفهرس_الثنائي: indexBinary؛
+        ترجمة ar حرر: free؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar عدد_القوائم: nList؛
+        ترجمة ar عدد_الاستقصاءات: nProbe؛
+        ترجمة ar المكمم: quantizer؛
+        ترجمة ar يمتلك_الحقول: ownFields؛
+        ترجمة ar أقصى_شفرات: maxCodes؛
+        ترجمة ar استخدم_الكومة: useHeap؛
+        ترجمة ar بحث_لكل_قائمة_معكوسة: perInvlistSearch؛
+        ترجمة ar ادمج_من: mergeFrom؛
+        ترجمة ar ابحث_في_المحدد_مسبقا: searchPreassigned؛
+        ترجمة ar هات_حجم_القائمة: getListSize؛
+        ترجمة ar اصنع_تعيينا_مباشرا: makeDirectMap؛
+        ترجمة ar عامل_عدم_التوازن: imbalanceFactor؛
+        ترجمة ar اطبع_الإحصائيات: printStats؛
     }
 
-    عرف فـهرس_مسطح: لقب IndexFlat؛
+    ترجمة ar فـهرس_مسطح: IndexFlat؛
     @دمج صنف فـهرس_مسطح {
-        عرف الفهرس: لقب index؛
-        عرف أنشئ: لقب new؛
-        عرف مثل: لقب cast؛
-        عرف حرر: لقب free؛
-        عرف هات_البيانات: لقب getXb؛
-        عرف احسب_مسافة_مجموعة_جزئية: لقب computeDistanceSubset؛
+        ترجمة ar الفهرس: index؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar حرر: free؛
+        ترجمة ar هات_البيانات: getXb؛
+        ترجمة ar احسب_مسافة_مجموعة_جزئية: computeDistanceSubset؛
     }
 
-    عرف فـهرس_مسطح_آيبي: لقب IndexFlatIp؛
+    ترجمة ar فـهرس_مسطح_آيبي: IndexFlatIp؛
     @دمج صنف فـهرس_مسطح_آيبي {
-        عرف الفهرس: لقب index؛
-        عرف أنشئ: لقب new؛
-        عرف مثل: لقب cast؛
-        عرف حرر: لقب free؛
+        ترجمة ar الفهرس: index؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar حرر: free؛
     }
 
-    عرف فـهرس_مسطح_ل2: لقب IndexFlatL2؛
+    ترجمة ar فـهرس_مسطح_ل2: IndexFlatL2؛
     @دمج صنف فـهرس_مسطح_ل2 {
-        عرف الفهرس: لقب index؛
-        عرف أنشئ: لقب new؛
-        عرف مثل: لقب cast؛
-        عرف حرر: لقب free؛
+        ترجمة ar الفهرس: index؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar حرر: free؛
     }
 
-    عرف فـهرس_تنقية_مسطح: لقب IndexRefineFlat؛
+    ترجمة ar فـهرس_تنقية_مسطح: IndexRefineFlat؛
     @دمج صنف فـهرس_تنقية_مسطح {
-        عرف الفهرس: لقب index؛
-        عرف أنشئ: لقب new؛
-        عرف مثل: لقب cast؛
-        عرف حرر: لقب free؛
-        عرف يمتلك_الحقول: لقب ownFields؛
-        عرف عامل_ك: لقب kFactor؛
+        ترجمة ar الفهرس: index؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar حرر: free؛
+        ترجمة ar يمتلك_الحقول: ownFields؛
+        ترجمة ar عامل_ك: kFactor؛
     }
 
-    عرف فـهرس_مسطح_أحادي_البعد: لقب IndexFlat1D؛
+    ترجمة ar فـهرس_مسطح_أحادي_البعد: IndexFlat1D؛
     @دمج صنف فـهرس_مسطح_أحادي_البعد {
-        عرف الفهرس: لقب index؛
-        عرف أنشئ: لقب new؛
-        عرف مثل: لقب cast؛
-        عرف حرر: لقب free؛
-        عرف حدث_التبديل: لقب updatePermutation؛
+        ترجمة ar الفهرس: index؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar حرر: free؛
+        ترجمة ar حدث_التبديل: updatePermutation؛
     }
 
-    عرف فـهرس_ملف_معكوس: لقب IndexIvf؛
+    ترجمة ar فـهرس_ملف_معكوس: IndexIvf؛
     @دمج صنف فـهرس_ملف_معكوس {
-        عرف الفهرس: لقب index؛
-        عرف حرر: لقب free؛
-        عرف مثل: لقب cast؛
-        عرف عدد_القوائم: لقب nList؛
-        عرف عدد_الاستقصاءات: لقب nProbe؛
-        عرف المكمم: لقب quantizer؛
-        عرف المكمم_يتدرب_وحيدا: لقب quantizerTrainsAlone؛
-        عرف يمتلك_الحقول: لقب ownFields؛
-        عرف ادمج_من: لقب mergeFrom؛
-        عرف انسخ_مجموعة_جزئية_إلى: لقب copySubsetTo؛
-        عرف ابحث_في_المحدد_مسبقا: لقب searchPreassigned؛
-        عرف هات_حجم_القائمة: لقب getListSize؛
-        عرف اصنع_تعيينا_مباشرا: لقب makeDirectMap؛
-        عرف عامل_عدم_التوازن: لقب imbalanceFactor؛
-        عرف اطبع_الإحصائيات: لقب printStats؛
-        عرف أحضر_معرفات_القائمة_المعكوسة: لقب getInvlistIds؛
-        عرف درب_المرمز: لقب trainEncoder؛
+        ترجمة ar الفهرس: index؛
+        ترجمة ar حرر: free؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar عدد_القوائم: nList؛
+        ترجمة ar عدد_الاستقصاءات: nProbe؛
+        ترجمة ar المكمم: quantizer؛
+        ترجمة ar المكمم_يتدرب_وحيدا: quantizerTrainsAlone؛
+        ترجمة ar يمتلك_الحقول: ownFields؛
+        ترجمة ar ادمج_من: mergeFrom؛
+        ترجمة ar انسخ_مجموعة_جزئية_إلى: copySubsetTo؛
+        ترجمة ar ابحث_في_المحدد_مسبقا: searchPreassigned؛
+        ترجمة ar هات_حجم_القائمة: getListSize؛
+        ترجمة ar اصنع_تعيينا_مباشرا: makeDirectMap؛
+        ترجمة ar عامل_عدم_التوازن: imbalanceFactor؛
+        ترجمة ar اطبع_الإحصائيات: printStats؛
+        ترجمة ar أحضر_معرفات_القائمة_المعكوسة: getInvlistIds؛
+        ترجمة ar درب_المرمز: trainEncoder؛
     }
 
-    عرف فـهرس_تعيين_معرفات: لقب IndexIdMap؛
+    ترجمة ar فـهرس_تعيين_معرفات: IndexIdMap؛
     @دمج صنف فـهرس_تعيين_معرفات {
-        عرف الفهرس: لقب index؛
-        عرف أنشئ: لقب new؛
-        عرف مثل: لقب cast؛
-        عرف يمتلك_الحقول: لقب ownFields؛
-        عرف هات_تعيين_المعرفات: لقب getIdMap؛
-        عرف الفهرس_الفرعي: لقب subIndex؛
+        ترجمة ar الفهرس: index؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar يمتلك_الحقول: ownFields؛
+        ترجمة ar هات_تعيين_المعرفات: getIdMap؛
+        ترجمة ar الفهرس_الفرعي: subIndex؛
     }
 
-    عرف فـهرس_تعيين_معرفات2: لقب IndexIdMap2؛
+    ترجمة ar فـهرس_تعيين_معرفات2: IndexIdMap2؛
     @دمج صنف فـهرس_تعيين_معرفات2 {
-        عرف الفهرس: لقب index؛
-        عرف أنشئ: لقب new؛
-        عرف مثل: لقب cast؛
-        عرف يمتلك_الحقول: لقب ownFields؛
-        عرف اصنع_تعيينا_عكسيا: لقب constructRevMap؛
-        عرف هات_تعيين_المعرفات: لقب getIdMap؛
-        عرف الفهرس_الفرعي: لقب subIndex؛
+        ترجمة ar الفهرس: index؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar يمتلك_الحقول: ownFields؛
+        ترجمة ar اصنع_تعيينا_عكسيا: constructRevMap؛
+        ترجمة ar هات_تعيين_المعرفات: getIdMap؛
+        ترجمة ar الفهرس_الفرعي: subIndex؛
     }
 
     // إحصائيات فهرس IVF
 
-    عرف إـحصائيات_فهرس_ملف_معكوس: لقب IndexIvfStats؛
+    ترجمة ar إـحصائيات_فهرس_ملف_معكوس: IndexIvfStats؛
     @دمج صنف إـحصائيات_فهرس_ملف_معكوس {
-        عرف عدد_الاستعلامات: لقب nq؛
-        عرف عدد_القوائم: لقب nList؛
-        عرف عدد_المسافات: لقب nDis؛
-        عرف عدد_تحديثات_الكومة: لقب nHeapUpdates؛
-        عرف وقت_التكميم: لقب quantizationTime؛
-        عرف وقت_البحث: لقب searchTime؛
-        عرف أعد_الضبط: لقب reset؛
+        ترجمة ar عدد_الاستعلامات: nq؛
+        ترجمة ar عدد_القوائم: nList؛
+        ترجمة ar عدد_المسافات: nDis؛
+        ترجمة ar عدد_تحديثات_الكومة: nHeapUpdates؛
+        ترجمة ar وقت_التكميم: quantizationTime؛
+        ترجمة ar وقت_البحث: searchTime؛
+        ترجمة ar أعد_الضبط: reset؛
     }
 
     // وسطاء البحث
 
-    عرف وسـطاء_بحث: لقب SearchParameters؛
+    ترجمة ar وسـطاء_بحث: SearchParameters؛
     @دمج صنف وسـطاء_بحث {
-        عرف أنشئ: لقب new؛
-        عرف حرر: لقب free؛
-        عرف عدد_الاستقصاءات: لقب nProbe؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حرر: free؛
+        ترجمة ar عدد_الاستقصاءات: nProbe؛
     }
 
-    عرف وسـطاء_بحث_ملف_معكوس: لقب SearchParametersIvf؛
+    ترجمة ar وسـطاء_بحث_ملف_معكوس: SearchParametersIvf؛
     @دمج صنف وسـطاء_بحث_ملف_معكوس {
-        عرف وسطاء_البحث: لقب searchParameters؛
-        عرف أنشئ: لقب new؛
-        عرف حرر: لقب free؛
-        عرف مثل: لقب cast؛
-        عرف المنتقي: لقب sel؛
-        عرف عدد_الاستقصاءات: لقب nProbe؛
-        عرف أقصى_شفرات: لقب maxCodes؛
+        ترجمة ar وسطاء_البحث: searchParameters؛
+        ترجمة ar أنشئ: new؛
+        ترجمة ar حرر: free؛
+        ترجمة ar مثل: cast؛
+        ترجمة ar المنتقي: sel؛
+        ترجمة ar عدد_الاستقصاءات: nProbe؛
+        ترجمة ar أقصى_شفرات: maxCodes؛
     }
 }

@@ -1,18 +1,18 @@
 import "Srl/Console";
 import "Srl/Array";
 import "Apm";
-Apm.importPackage("Alusus/Faiss@0.1");
+Apm.importPackage("Alusus/Faiss@1.0");
 use Faiss;
 use Srl;
 
-def D: int = 8;
-def NB: Int[64] = 80;
-def NQ: Int[64] = 2;
-def K: Int[64] = 3;
+var D: int = 8;
+var NB: Int[64] = 80;
+var NQ: Int[64] = 2;
+var K: Int[64] = 3;
 
 // Prepare the data
 def xb: Array[Float];
-def i: Int[64] = 0;
+var i: Int[64] = 0;
 for i = 0, i < NB * D, i++ {
     xb.add((i % D) + 1);
 }
@@ -42,7 +42,7 @@ def distances: array[float, 6];
 index.search(NQ, xq.buf, 3, distances, labels);
 
 // Print the results
-def j: int = 0;
+var j: int = 0;
 for i = 0, i < NQ, i++ {
     Console.print("Query %i:\n", i);
     for j = 0, j < 3, j++ {

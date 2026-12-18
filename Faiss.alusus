@@ -1,7 +1,7 @@
 import "Srl/System";
 import "Srl/String";
 import "ProcessExt";
-import "Core";
+import "compiler";
 
 if Process.getOption({ "faiss_use_gpu", "فيس_استعمل_معالج_الرسوميات" }) == "1" {
     Core.importFile("Bin/Gpu/libfaiss.so");

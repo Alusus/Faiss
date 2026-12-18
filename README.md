@@ -12,7 +12,7 @@ This library provides Alusus bindings to FAISS, enabling high-performance vector
 
 ```
 import "Apm";
-Apm.importPackage("Alusus/Faiss@0.1");
+Apm.importPackage("Alusus/Faiss@1.0");
 use Faiss;
 ```
 
@@ -22,7 +22,7 @@ use Faiss;
 import "Srl/Console";
 import "Srl/Array";
 import "Apm";
-Apm.importPackage("Alusus/Faiss@0.1");
+Apm.importPackage("Alusus/Faiss@1.0");
 use Srl;
 use Faiss;
 

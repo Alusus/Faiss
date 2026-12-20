@@ -39,7 +39,7 @@
         handler this.isTrained: Int;
 
         @expname[faiss_Index_metric_type]
-        handler this.metricType: MetricType;
+        handler this.metricType: Int;
 
         @expname[faiss_Index_verbose]
         handler this.verbose: Int;
@@ -175,7 +175,7 @@
         handler this.nTotal: Int[64];
 
         @expname[faiss_IndexBinary_metric_type]
-        handler this.metricType: MetricType;
+        handler this.metricType: Int;
 
         @expname[faiss_IndexBinary_verbose]
         handler this.verbose: Int;
@@ -326,7 +326,7 @@
         func new(obj: ref[ref[IndexFlat]]): Int;
 
         @expname[faiss_IndexFlat_new_with]
-        func new(obj: ref[ref[IndexFlat]], d: Int[64], metric: MetricType): Int;
+        func new(obj: ref[ref[IndexFlat]], d: Int[64], metric: Int): Int;
 
         @expname[faiss_IndexFlat_cast]
         func cast(base: ref[Index]): ref[IndexFlat];

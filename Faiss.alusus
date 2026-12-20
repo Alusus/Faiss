@@ -1,5 +1,6 @@
 import "Srl/System";
 import "Srl/String";
+import "Srl/Array";
 import "ProcessExt";
 import "compiler";
 
@@ -24,17 +25,17 @@ import "Faiss/Index";
 import "Faiss/SearchParameters";
 
 @merge module Faiss {
-    func getBuildDependencies(): Array[String] {
+    func getBuildDependencies(): Srl.Array[Srl.String] {
         def sourceDir: getThisSourceDirectory[];
         if Process.getOption({ "faiss_use_gpu", "فيس_استعمل_معالج_الرسوميات" }) == "1" {
-            return Array[String]({
-                String(sourceDir) + "Bin/Gpu/libfaiss.so",
-                String(sourceDir) + "Bin/Gpu/libfaiss_c.so",
+            return Srl.Array[Srl.String]({
+                Srl.String(sourceDir) + "Bin/Gpu/libfaiss.so",
+                Srl.String(sourceDir) + "Bin/Gpu/libfaiss_c.so",
             });
         } else {
-            return Array[String]({
-                String(sourceDir) + "Bin/Cpu/libfaiss.so",
-                String(sourceDir) + "Bin/Cpu/libfaiss_c.so",
+            return Srl.Array[Srl.String]({
+                Srl.String(sourceDir) + "Bin/Cpu/libfaiss.so",
+                Srl.String(sourceDir) + "Bin/Cpu/libfaiss_c.so",
             });
         }
     }

@@ -73,7 +73,7 @@ use Faiss;
 
 // Create a flat index with 4-dimensional vectors
 def index: ref[Index];
-Index.new(index, 4, "Flat", MetricType.METRIC_INNER_PRODUCT);
+Index.new(index, 4, "Flat", MetricType.INNER_PRODUCT);
 
 // Add vectors to the index
 def xb: Array[Float]({1.0, 2.0, 3.0, 4.0, 2.0, 3.0, 4.0, 5.0});
@@ -333,7 +333,7 @@ isTrained: Int
 <div dir=ltr>
 
 ```
-metricType: MetricType
+metricType: Int
 ```
 
 </div>
@@ -373,7 +373,7 @@ verbose: Int
 
 ```
 func new(obj: ref[ref[IndexFlat]]): Int
-func new(obj: ref[ref[IndexFlat]], d: Int[64], metric: MetricType): Int
+func new(obj: ref[ref[IndexFlat]], d: Int[64], metric: Int): Int
 ```
 
 </div>
@@ -1107,14 +1107,14 @@ handler this.symmetricDis(i: Int[64], j: Int[64], vd: ref[array[Float]]): Int
 
 مقاييس المسافة. [توثيق](https://github.com/facebookresearch/faiss/wiki/MetricType-and-distances)
 
-* `_نتاج_داخلي_` / `METRIC_INNER_PRODUCT` (`0`): الجداء الداخلي (أقصى تشابه)
-* `_ل2_` / `METRIC_L2` (`1`): المسافة الإقليدية (معيار L2)
-* `_ل1_` / `METRIC_L1` (`2`): مسافة مانهاتن (معيار L1)
-* `_ل8_` / `METRIC_LINF` (`3`): معيار اللانهاية (مسافة تشيبيشيف)
-* `_لس_` / `METRIC_LP` (`4`): معيار Lp
-* `_كانبيرا_` / `METRIC_CANBERRA` (`20`): مسافة كانبيرا
-* `_براي_كرتس_` / `METRIC_BRAY_CURTIS` (`21`): تباين براي-كورتس
-* `_جنسن_شانون_` / `METRIC_JENSEN_SHANNON` (`22`): تباعد جينسن-شانون
+* `_نتاج_داخلي_` / `INNER_PRODUCT` (`0`): الجداء الداخلي (أقصى تشابه)
+* `_ل2_` / `L2` (`1`): المسافة الإقليدية (معيار L2)
+* `_ل1_` / `L1` (`2`): مسافة مانهاتن (معيار L1)
+* `_ل8_` / `LINF` (`3`): معيار اللانهاية (مسافة تشيبيشيف)
+* `_لس_` / `LP` (`4`): معيار Lp
+* `_كانبيرا_` / `CANBERRA` (`20`): مسافة كانبيرا
+* `_براي_كرتس_` / `BRAY_CURTIS` (`21`): تباين براي-كورتس
+* `_جنسن_شانون_` / `JENSEN_SHANNON` (`22`): تباعد جينسن-شانون
 
 #### رمـز_خطأ / ErrorCode
 

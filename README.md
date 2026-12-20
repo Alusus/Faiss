@@ -28,7 +28,7 @@ use Faiss;
 
 // Create a flat index with 4-dimensional vectors
 def index: ref[Index];
-Index.new(index, 4, "Flat", MetricType.METRIC_INNER_PRODUCT);
+Index.new(index, 4, "Flat", MetricType.INNER_PRODUCT);
 
 // Add vectors to the index
 def xb: Array[Float]({1.0, 2.0, 3.0, 4.0, 2.0, 3.0, 4.0, 5.0});
@@ -161,7 +161,7 @@ Whether index is trained (0 or 1).
 #### metricType
 
 ```
-metricType: MetricType
+metricType: Int
 ```
 Distance metric being used.
 
@@ -182,7 +182,7 @@ Brute-force index performing exact search. [Guide](https://github.com/facebookre
 
 ```
 func new(obj: ref[ref[IndexFlat]]): Int
-func new(obj: ref[ref[IndexFlat]], d: Int[64], metric: MetricType): Int
+func new(obj: ref[ref[IndexFlat]], d: Int[64], metric: Int): Int
 ```
 
 **Additional methods:**
@@ -559,14 +559,14 @@ Symmetric distance.
 
 Distance metrics. [Docs](https://github.com/facebookresearch/faiss/wiki/MetricType-and-distances)
 
-* `METRIC_INNER_PRODUCT` (0): Inner product (maximum similarity)
-* `METRIC_L2` (1): Euclidean distance (L2 norm)
-* `METRIC_L1` (2): Manhattan distance (L1 norm)
-* `METRIC_LINF` (3): Infinity norm (Chebyshev distance)
-* `METRIC_LP` (4): Lp norm
-* `METRIC_CANBERRA` (20): Canberra distance
-* `METRIC_BRAY_CURTIS` (21): Bray-Curtis dissimilarity
-* `METRIC_JENSEN_SHANNON` (22): Jensen-Shannon divergence
+* `INNER_PRODUCT` (0): Inner product (maximum similarity)
+* `L2` (1): Euclidean distance (L2 norm)
+* `L1` (2): Manhattan distance (L1 norm)
+* `LINF` (3): Infinity norm (Chebyshev distance)
+* `LP` (4): Lp norm
+* `CANBERRA` (20): Canberra distance
+* `BRAY_CURTIS` (21): Bray-Curtis dissimilarity
+* `JENSEN_SHANNON` (22): Jensen-Shannon divergence
 
 #### ErrorCode
 
